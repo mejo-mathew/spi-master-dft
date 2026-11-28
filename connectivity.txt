@@ -1,0 +1,2 @@
+INFO (TSV-068): The length of the longest scan chain is 44 bit positions, which is 100% of the average scan chain length 44 (based on 44 total scan chain bits and 1 valid scan chains).   [end TSV_068] 
+INFO (TSV-378): Scan chain beginning at 'pin scan_in' and ending at 'pin scan_out' is controllable and observable. The length of the scan chain is 44 bit positions.   [end TSV_378] 

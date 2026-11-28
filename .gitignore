@@ -1,0 +1,23 @@
+# Licensed PDK / cell models (obtain through approved channels)
+/lib/
+*.lib
+*.lib.gz
+*.lbr
+*.lef
+*.gds
+*.db
+# Tool-generated state and machine-specific output
+/outputs/
+/reports/
+/logs/
+/fv/
+*.cmd
+*.cmd[0-9]*
+*.log
+*.log[0-9]*
+*.tstamp
+*.vcd
+*.vvp
+*.swp
+*~
+.env

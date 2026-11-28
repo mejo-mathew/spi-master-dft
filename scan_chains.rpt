@@ -1,0 +1,54 @@
+Reporting 1 scan chain (muxed_scan)
+ 
+Chain 1: top_chain 
+  scan_in:      scan_in 
+  scan_out:     scan_out   
+  shift_enable: SE (active high) 
+  clock_domain: clk (edge: rise)
+  length: 44
+    bit 1 	busy_reg  <clk (rise)>  
+    bit 2 	clk_cnt_reg[0]  <clk (rise)>  
+    bit 3 	clk_cnt_reg[1]  <clk (rise)>  
+    bit 4 	clk_cnt_reg[2]  <clk (rise)>  
+    bit 5 	clk_cnt_reg[3]  <clk (rise)>  
+    bit 6 	clk_cnt_reg[4]  <clk (rise)>  
+    bit 7 	clk_cnt_reg[5]  <clk (rise)>  
+    bit 8 	clk_cnt_reg[6]  <clk (rise)>  
+    bit 9 	clk_cnt_reg[7]  <clk (rise)>  
+    bit 10 	clk_cnt_reg[8]  <clk (rise)>  
+    bit 11 	clk_cnt_reg[9]  <clk (rise)>  
+    bit 12 	clk_cnt_reg[10]  <clk (rise)>  
+    bit 13 	clk_cnt_reg[11]  <clk (rise)>  
+    bit 14 	clk_cnt_reg[12]  <clk (rise)>  
+    bit 15 	clk_cnt_reg[13]  <clk (rise)>  
+    bit 16 	clk_cnt_reg[14]  <clk (rise)>  
+    bit 17 	clk_cnt_reg[15]  <clk (rise)>  
+    bit 18 	cs_n_reg  <clk (rise)>  
+    bit 19 	done_reg  <clk (rise)>  
+    bit 20 	edge_cnt_reg[0]  <clk (rise)>  
+    bit 21 	edge_cnt_reg[1]  <clk (rise)>  
+    bit 22 	edge_cnt_reg[2]  <clk (rise)>  
+    bit 23 	edge_cnt_reg[3]  <clk (rise)>  
+    bit 24 	edge_cnt_reg[4]  <clk (rise)>  
+    bit 25 	mosi_reg  <clk (rise)>  
+    bit 26 	rx_data_reg[0]  <clk (rise)>  
+    bit 27 	rx_data_reg[1]  <clk (rise)>  
+    bit 28 	rx_data_reg[2]  <clk (rise)>  
+    bit 29 	rx_data_reg[3]  <clk (rise)>  
+    bit 30 	rx_data_reg[4]  <clk (rise)>  
+    bit 31 	rx_data_reg[5]  <clk (rise)>  
+    bit 32 	rx_data_reg[6]  <clk (rise)>  
+    bit 33 	rx_data_reg[7]  <clk (rise)>  
+    bit 34 	sclk_reg  <clk (rise)>  
+    bit 35 	state_reg[0]  <clk (rise)>  
+    bit 36 	state_reg[1]  <clk (rise)>  
+    bit 37 	tx_shift_reg[0]  <clk (rise)>  
+    bit 38 	tx_shift_reg[1]  <clk (rise)>  
+    bit 39 	tx_shift_reg[2]  <clk (rise)>  
+    bit 40 	tx_shift_reg[3]  <clk (rise)>  
+    bit 41 	tx_shift_reg[4]  <clk (rise)>  
+    bit 42 	tx_shift_reg[5]  <clk (rise)>  
+    bit 43 	tx_shift_reg[6]  <clk (rise)>  
+    bit 44 	tx_shift_reg[7]  <clk (rise)>  
+------------------------
+

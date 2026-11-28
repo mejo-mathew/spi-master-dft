@@ -2,6 +2,9 @@
 
 Academic ASIC testing project: an 8-bit, parameterized SPI master synthesized in Cadence Genus and tested with Cadence Modus. The design uses a single system clock, asynchronous active-low reset, a three-state FSM, configurable clock division and CPOL/CPHA controls.
 
+
+For detailed results and simulation steps: https://drive.google.com/drive/folders/1eQjOa0fm8heDTOuGmDscZIa9lfm9OzW7?usp=sharing
+
 ## Measured results
 
 | Metric | Result |
